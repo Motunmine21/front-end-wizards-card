@@ -1,0 +1,72 @@
+body {
+    font-family:  Arial, sans-serif;
+    background: #f4f4f4;
+    padding: 20px;
+} 
+
+.card {
+    max-width: 450px;
+    margin: auto;
+    background: #fff;
+    padding: 16px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0, 1);
+}
+
+.checkbox {
+    display:block;
+    margin-bottom: 10px;
+
+}
+
+.meta {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0;
+
+}
+
+.priority{
+    padding: 4px;
+    border-radius: 5px;
+    color: white;
+}
+
+.priority.high {
+    background: red;
+}
+
+.status {
+    font-weight: bold;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 10px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tags li {
+  background: #eee;
+  padding: 4px 8px;
+  border-radius: 5px;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:focus {
+  outline: 2px solid blue;
+}
